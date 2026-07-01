@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edusystem CRM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo-section">
+                <span class="logo-text"><img src="./images/2024-02-06 14.30 1 (1).png   " alt=""></span>
+            </div>
+
+            <ul class="menu-list">
+                <li class="menu-item" data-tab="tasklar">
+                    <i class="fa-regular fa-circle-check"></i>
+                    <span>Tasklar</span>
+                </li>
+                <li class="menu-item active" data-tab="lidlar">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Lidlar</span>
+                </li>
+                <li class="menu-item" data-tab="yoqlama">
+                    <i class="fa-solid fa-signature"></i>
+                    <span>Yo'qlama</span>
+                </li>
+                <li class="menu-item" data-tab="oquvchilar">
+                    <i class="fa-regular fa-user"></i>
+                    <span>O'quvchilar</span>
+                </li>
+                <li class="menu-item" data-tab="guruhlar">
+                    <i class="fa-solid fa-user-group"></i>
+                    <span>Guruhlar</span>
+                </li>
+                <li class="menu-item" data-tab="ustozlar">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Ustozlar</span>
+                </li>
+                <li class="menu-item" data-tab="arxiv">
+                    <i class="fa-solid fa-box-archive"></i>
+                    <span>Arxiv</span>
+                </li>
+                <ul class="sidebar-menu">
+
+                    <li class="menu-item dropdown" data-tab="moliya">
+                        <div class="dropdown-trigger">
+                            <div>
+                                <i class="fa-solid fa-dollar-sign"></i>
+                                <span>Moliya</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <ul class="submenu">
+                            <li><a href="#">To'lovlar</a></li>
+                            <li><a href="#">Chiqimlar</a></li>
+                            <li><a href="#">Hisobotlar</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="menu-item dropdown" data-tab="feedbacks">
+                        <div class="dropdown-trigger">
+                            <div>
+                                <i class="fa-regular fa-comment-dots"></i>
+                                <span>Feedbacks</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <ul class="submenu">
+                            <li><a href="#">O'qituvchilarga</a></li>
+                            <li><a href="#">Talab va takliflar</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="menu-item" data-tab="sozlamalar">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Sozlamalar</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="search-container">
+                    <input type="text" placeholder="Qidirish">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                </div>
+                <div class="profile-container">
+                    <div class="profile-avatar"><i class="fa-regular fa-user"></i></div>
+                    <span class="profile-name">John Doe</span>
+                    <i class="fa-solid fa-chevron-down profile-arrow"></i>
+                </div>
+            </header>
+
+            <div class="sub-header">
+                <div class="user-title-box">
+                    <button class="back-btn"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div>
+                        <h2>Abdulkarimov Muhammadibrohim Muhammadyusuf o'g'li</h2>
+                        <span class="lid-id">Lid ID: 24659841</span>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button class="convert-btn">O'quvchiga aylantirish</button>
+                    <button class="more-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card left-card">
+                    <div class="avatar-large"><i class="fa-solid fa-user"></i></div>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="label">Status:</span>
+                            <div class="status-select"><span>Guruh ochilishini kutyapti</span><i
+                                    class="fa-solid fa-up-down"></i></div>
+                        </div>
+                        <div class="info-item"><span class="label">Telefon raqam:</span><span
+                                class="value font-medium">+998 90 123 45 67</span></div>
+                        <div class="info-item"><span class="label">Hudud:</span><span
+                                class="value">Qoraqalpog'iston/Qo'ng'irot t.</span></div>
+                        <div class="info-item"><span class="label">Kelgan manbasi:</span><span class="value">Do'stimdan
+                                eshitdim</span></div>
+                        <div class="info-item"><span class="label">Telegram ID:</span><span
+                                class="value color-blue">443149298</span></div>
+                        <div class="info-item"><span class="label">Qo'shdi:</span><span
+                                class="value">Muhammadbobur</span></div>
+                        <div class="info-item"><span class="label">Registratsiya sanasi:</span><span
+                                class="value">01.01.2021</span></div>
+                        <div class="info-item"><span class="label">Tug'ilgan kuni:</span><span
+                                class="value">11.24.2000</span></div>
+                    </div>
+                </div>
+
+                <div class="right-content-wrapper">
+                    <div class="card comment-card">
+                        <h3>Kommentariya:</h3>
+                        <p>Vitae pharetra donec fames dapibus. Adipiscing suscipit posuere tincidunt magna in dignissim
+                            netus sagittis.</p>
+                    </div>
+
+                    <div class="tabs-container">
+                        <button class="tab-btn active">Kontaktlari</button>
+                        <button class="tab-btn">Qiziqqan kurslari</button>
+                        <button class="tab-btn">Tasklar</button>
+                        <button class="tab-btn">Aloqa tarixi</button>
+                        <button class="tab-btn">Xabarlar</button>
+                    </div>
+
+                    <div class="card contacts-card">
+                        <div class="contact-row">
+                            <div class="contact-info"><span class="contact-name">Qo'shimcha telefon raqami</span></div>
+                            <span class="contact-phone">+998 99 123 45 67</span>
+                        </div>
+                        <div class="contact-row">
+                            <div class="contact-info"><span class="contact-name">Muhammadjonov Abdusattor</span><span
+                                    class="contact-relation">Otasi</span></div>
+                            <span class="contact-phone">+998 99 123 45 67</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
